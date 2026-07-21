@@ -1,0 +1,9 @@
+﻿order_id,customer_id,status,amount,created_at
+1,101,completed,250,1/5/2024
+2,101,completed,120.5,1/12/2024
+3,102,cancelled,80,1/15/2024
+4,103,completed,340,2/1/2024
+5,103,completed,95.25,2/3/2024
+6,104,pending,150,2/10/2024
+7,101,completed,410,2/14/2024
+8,102,completed,60,2/20/2024
