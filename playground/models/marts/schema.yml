@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: customer_orders_summary
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+      - name: total_orders
+        tests:
+          - not_null
