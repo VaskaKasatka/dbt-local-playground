@@ -7,6 +7,10 @@ models:
         tests:
           - unique
           - not_null
+          - dbt_utils.relationships_where:
+              arguments:
+                to: ref('stg_orders')
+                field: customer_id
       - name: total_orders
         tests:
           - not_null

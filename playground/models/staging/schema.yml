@@ -3,6 +3,9 @@ version: 2
 models:
   - name: stg_orders
     columns:
+      - name: order_surrogate_key
+        tests:
+          - unique
       - name: order_id
         tests:
           - unique
