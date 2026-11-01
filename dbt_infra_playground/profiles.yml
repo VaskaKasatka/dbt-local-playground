@@ -1,0 +1,12 @@
+dbt_infra_playground:
+  outputs:
+    postgres:
+      type: postgres
+      threads: 2
+      host: 127.0.0.1
+      port: 5432
+      user: "postgres"
+      pass: "xatakref1"
+      dbname: "dbttest"
+      schema: "dbt_dev"
+  target: postgres
